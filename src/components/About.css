@@ -1,0 +1,64 @@
+#about {
+  padding: var(--section-pad);
+  background: var(--navy-dark);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.about-col p {
+  color: var(--grey);
+  line-height: 1.9;
+  margin-bottom: 16px;
+  font-size: var(--fs-base);
+}
+
+.about-btn {
+  display: inline-block;
+  margin-top: 8px;
+}
+
+/* Education list */
+.edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.edu-item {
+  border-left: 2px solid var(--gold);
+  padding-left: 16px;
+}
+
+.edu-period {
+  font-size: var(--fs-base);
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 2px;
+}
+
+.edu-school {
+  font-size: var(--fs-small);
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.edu-detail {
+  color: var(--white);
+  font-size: var(--fs-small);
+  margin-bottom: 4px;
+}
+
+.edu-courses {
+  color: var(--grey);
+  font-size: var(--fs-small);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+}

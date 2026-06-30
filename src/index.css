@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy-dark:   #0A1628;
+  --navy-mid:    #1E3A5F;
+  --navy-light:  #2A4F7C;
+  --gold:        #C9A84C;
+  --gold-light:  #E2C06B;
+  --white:       #F5F5F5;
+  --grey:        #A0AEC0;
+  --grey-dark:   #4A5568;
+  --card-bg:     #132035;
+
+  --fs-small:  0.85rem;
+  --fs-base:   1rem;
+  --fs-lg:     1.2rem;
+  --fs-xl:     1.5rem;
+  --fs-2xl:    2rem;
+  --fs-3xl:    2.8rem;
+  --fs-4xl:    3.5rem;
+
+  --section-pad: 80px 0;
+  --container:   1100px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: var(--navy-dark);
+  color: var(--white);
+  line-height: 1.7;
+}
+
+/* Utility: container wrapper */
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Utility: gold accent text */
+.gold {
+  color: var(--gold);
+}
+
+/* Utility: section title */
+.section-title {
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+
+.section-title span {
+  color: var(--gold);
+}
+
+/* Divider bawah judul */
+.title-divider {
+  width: 50px;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 2px;
+  margin-bottom: 40px;
+}
+
+/* Scrollbar custom */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--navy-dark); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
