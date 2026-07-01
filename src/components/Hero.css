@@ -8,7 +8,6 @@
   overflow: hidden;
 }
 
-/* Glow dekoratif di background */
 .hero::before {
   content: '';
   position: absolute;
@@ -27,7 +26,6 @@
   gap: 48px;
 }
 
-/* Teks kiri */
 .hero-text { flex: 1; }
 
 .hero-greeting {
@@ -63,7 +61,6 @@
   line-height: 1.8;
 }
 
-/* Tombol */
 .hero-buttons {
   display: flex;
   gap: 16px;
@@ -102,28 +99,30 @@
   color: var(--navy-dark);
 }
 
-/* Social icons */
 .hero-social {
-  display: flex;
-  gap: 16px;
+    display: flex;
+    gap: 16px;
+    margin-top: 20px;
 }
 
 .hero-social a {
-  color: var(--grey);
-  transition: color 0.2s, transform 0.2s;
-  display: flex;
-  align-items: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.hero-social a:hover {
-  color: var(--gold);
-  transform: translateY(-3px);
+.hero-social-icon {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.3s ease;
 }
 
-/* Card kanan */
+.hero-social-icon:hover {
+    transform: scale(1.15);
+}
+
 .hero-visual { flex: 0 0 340px; }
 
-/* Foto profil kanan */
 .hero-visual {
   flex: 0 0 320px;
   display: flex;
@@ -141,7 +140,6 @@
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
 }
 
-/* Responsive */
 @media (max-width: 900px) {
   .hero-inner { flex-direction: column; text-align: center; }
   .hero-visual { width: 100%; max-width: 340px; }
