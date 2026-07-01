@@ -1,12 +1,12 @@
 import { useState, useEffect } from 'react'
 import './Navbar.css'
 
-// Daftar menu navigasi
 const navLinks = [
   { label: 'Home',       href: '#hero' },
   { label: 'About',      href: '#about' },
   { label: 'Skills',     href: '#skills' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Certifications', href: '#certifications' },
   { label: 'Projects',   href: '#projects' },
   { label: 'Contact',    href: '#contact' },
 ]
@@ -20,7 +20,6 @@ function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50)
 
-      // Cek section mana yang sedang terlihat
       navLinks.forEach(({ href }) => {
         const el = document.querySelector(href)
         if (el) {
@@ -40,12 +39,10 @@ function Navbar() {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="container navbar-inner">
 
-        {/* Logo / Nama */}
         <a href="#hero" className="navbar-logo">
           My Portofolio
         </a>
 
-        {/* Menu desktop */}
         <ul className={`navbar-links ${menuOpen ? 'open' : ''}`}>
           {navLinks.map((link) => (
             <li key={link.href}>
